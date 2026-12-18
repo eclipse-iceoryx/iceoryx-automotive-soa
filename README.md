@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This repository is not maintained and will not receive any updates or security patches.
+
 # Using iceoryx for automotive frameworks like AUTOSAR Adaptive ara::com
 
 ## Introduction
